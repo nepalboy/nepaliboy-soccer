@@ -1,7 +1,6 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<script async src="https://www.googletagmanager.com/gtag/js?id=G-TBTW4NRMLS"></script><script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments);}gtag('js',new Date());gtag('config','G-TBTW4NRMLS');</script>
     <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4543555000395830" crossorigin="anonymous"></script>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -14,6 +13,7 @@
     <meta property="og:type" content="website">
     <meta name="twitter:card" content="summary_large_image">
     <link rel="stylesheet" href="style.css?v=7">
+    <link rel="stylesheet" href="search.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800;900&display=swap" rel="stylesheet">
@@ -29,7 +29,7 @@
 
     <main class="container">
         <!-- Column 1: Recent News -->
-        <section class="column">
+        <section class="column" id="recent-news">
             <h2 class="column-title">Recent News</h2>
 
             <div class="news-subsection">
@@ -77,7 +77,7 @@
         </section>
 
         <!-- Column 2: Analysis + Picture of the Week -->
-        <section class="column">
+        <section class="column" id="analysis">
             <h2 class="column-title">📊 Analysis</h2>
             <a href="sdfc-kansas-city-0-1.html" class="analysis-card">
                 <div class="analysis-body">
@@ -128,7 +128,7 @@
                 </div>
             </a>
 
-            <h2 class="column-title" style="margin-top: 10px;">Picture of the Week</h2>
+            <h2 class="column-title" id="picture-of-the-week" style="margin-top: 10px;">Picture of the Week</h2>
             <div class="featured-section">
                 <div class="picture-of-the-week-container">
                     <img id="featured-img" src="sdfc-seattle-extra-autograph.jpg" alt="San Diego FC player signing for young fans at Snapdragon Stadium" class="featured-img">
@@ -142,7 +142,7 @@
         </section>
 
         <!-- Column 3: Recent Thumbnails & Upload -->
-        <section class="column">
+        <section class="column" id="gallery">
             <h2 class="column-title">Recent Gallery</h2>
             <div id="gallery-grid" class="gallery-grid">
                 <img src="sdfc-seattle-extra-autograph.jpg" alt="Player signing for young fans at Snapdragon, SDFC vs Seattle" class="thumb">
@@ -176,7 +176,7 @@
     </main>
 
     <!-- Transfer News: full-width strip -->
-    <section class="transfer-news-section">
+    <section class="transfer-news-section" id="transfer-news">
         <h2 class="column-title">🔄 Transfer News</h2>
         <div class="transfer-news-grid">
                     <a href="https://www.tribalfootball.com/article/de-bruyne-eyes-mls-move-as-napoli-future-comes-into-focus-da291543-2a9e-4bc4-bd63-6915035d1129" class="news-card" target="_blank">
@@ -207,7 +207,7 @@
     </section>
 
     <!-- Global Soccer News: full-width horizontal strip -->
-    <section class="global-news-section">
+    <section class="global-news-section" id="global-news">
         <h2 class="column-title">🌍 Global Soccer News</h2>
         <div class="global-news-grid">
                     <a href="https://www.reuters.com/sports/soccer/man-city-rue-poor-finishing-home-loss-brighton-2026-10-31/" class="news-card" target="_blank">
@@ -254,5 +254,6 @@
     </div>
 
     <script src="script.js"></script>
+    <script src="search.js" defer></script>
 </body>
 </html>
